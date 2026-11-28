@@ -82,7 +82,7 @@ export function ProductScene({ product, index, theme }: ProductSceneProps) {
       <div className="pointer-events-none absolute inset-x-0 top-[7%] select-none" aria-hidden>
         <p
           data-name
-          className="lm-italic whitespace-nowrap text-center text-[clamp(6rem,24vw,23rem)] leading-[0.85] tracking-[-0.045em] text-[color-mix(in_srgb,var(--t-accent)_17%,transparent)]"
+          className="lm-italic whitespace-nowrap text-center text-[clamp(4.5rem,21vw,23rem)] leading-[0.85] tracking-[-0.045em] text-[color-mix(in_srgb,var(--t-accent)_20%,transparent)] lg:text-[color-mix(in_srgb,var(--t-accent)_17%,transparent)]"
         >
           {first}
         </p>
@@ -92,6 +92,11 @@ export function ProductScene({ product, index, theme }: ProductSceneProps) {
         {/* sinistra: racconto */}
         <div data-col className={cn("order-2 lg:order-none", index % 2 && "lg:order-3")}>
           <Reveal>
+            {/* il nome è scritto anche qui, nel testo: la scritta gigante dietro è decorativa e su mobile si taglia */}
+            <h3 className="lm-italic mb-7 text-[clamp(3.2rem,16vw,5rem)] leading-[0.95] tracking-[-0.035em] lg:text-[clamp(2.6rem,3.6vw,3.8rem)]">
+              {first}{" "}
+              <span className="lm-script t-accent text-[1.3em] leading-none">{kind.toLowerCase()}</span>
+            </h3>
             <p className="lm-eyebrow mb-5 flex items-center gap-3">
               <span className="t-accent lm-italic text-[1.5rem] tracking-normal normal-case">0{index + 1}</span>
               <span className="h-px w-10 bg-[var(--t-line)]" />

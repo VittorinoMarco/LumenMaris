@@ -34,8 +34,8 @@ const steps: JourneyStep[] = [
     accent: "Ogni flacone unico",
     description:
       "Il profumo viene sigillato nel vetro artigianalmente. Solo così ogni bottiglia può vivere il suo affinamento sottomarino.",
-    image: lumenImages.saracenumMuretto,
-    alt: "Flacone Saracenum sul muretto",
+    image: lumenImages.thalasiOmbra,
+    alt: "Mano che solleva il flacone Thalasi appena sigillato",
   },
   {
     num: "04",
@@ -52,8 +52,8 @@ const steps: JourneyStep[] = [
     accent: "Pezzo unico",
     description:
       "Recupero in superficie e stabilizzazione: ogni bottiglia esce dal mare con una storia olfattiva irripetibile.",
-    image: lumenImages.thalasiMuretto,
-    alt: "Flacone Thalasi Lumen Maris",
+    image: lumenImages.thalasiSguardo,
+    alt: "Il flacone Thalasi, appena riemerso, tra le mani",
   },
 ];
 

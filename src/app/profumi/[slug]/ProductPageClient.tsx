@@ -70,8 +70,8 @@ export function ProductPageClient({ product, relatedProduct }: ProductPageClient
           </ClipReveal>
 
           {gallery.length > 1 && (
-            <div className="mt-5 flex justify-center gap-3">
-              {gallery.slice(0, 5).map((src, i) => (
+            <div className="mt-5 flex flex-wrap justify-center gap-3">
+              {gallery.map((src, i) => (
                 <button
                   key={src}
                   type="button"

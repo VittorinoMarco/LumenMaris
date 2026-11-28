@@ -60,7 +60,7 @@ export async function POST(request: NextRequest) {
 
     const lineItems: Stripe.Checkout.SessionCreateParams.LineItem[] =
       validated.lines.map((line) => {
-        const priceId = getStripePriceIdForSlug(line.slug);
+        const priceId = line.stripePriceId || getStripePriceIdForSlug(line.slug);
         if (priceId) {
           return { price: priceId, quantity: line.quantity };
         }

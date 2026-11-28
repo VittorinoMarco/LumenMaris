@@ -113,8 +113,8 @@ export default function ContattiPage() {
           <div>
             <ClipReveal>
               <ParallaxImage
-                src={lumenImages.thalasiImmersa}
-                alt="Thalasi immersa nel Tirreno"
+                src={lumenImages.thalasiSpray}
+                alt="Thalasi spruzzato sulla pelle"
                 sizes="(max-width: 1024px) 80vw, 420px"
                 speed={6}
                 frameClassName="lm-arch mx-auto aspect-[3/4] max-w-sm shadow-[0_40px_80px_-38px_rgba(14,54,71,0.5)]"

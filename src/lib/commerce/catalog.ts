@@ -10,6 +10,7 @@ export interface ValidatedLineItem {
   quantity: number;
   imageUrl: string;
   size: string;
+  stripePriceId: string | null;
 }
 
 function isUuid(value: string): boolean {
@@ -116,6 +117,7 @@ export async function validateCartItems(
       quantity: qty,
       imageUrl: product.image_url ?? "",
       size: product.size,
+      stripePriceId: product.stripe_price_id,
     });
   }
 

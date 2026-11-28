@@ -27,7 +27,7 @@ export function LumenPoetrySection() {
         <Float distance={110} className="absolute right-[1%] top-[26%] hidden w-[19%] lg:block">
           <ClipReveal from="left" delay={0.1}>
             <ParallaxFrame speed={7} className="aspect-[4/5] rounded-[2rem] shadow-[0_30px_60px_-30px_rgba(14,54,71,0.45)]">
-              <Image src={lumenImages.thalasiImmersa} alt="Thalasi immersa" fill sizes="20vw" className="object-cover" />
+              <Image src={lumenImages.thalasiPosa} alt="Thalasi tra le mani" fill sizes="20vw" className="object-cover" />
             </ParallaxFrame>
           </ClipReveal>
         </Float>
@@ -58,7 +58,7 @@ export function LumenPoetrySection() {
           </ClipReveal>
           <ClipReveal from="top" delay={0.12}>
             <div className="relative mt-10 aspect-[3/4.2] rounded-[1.6rem] overflow-hidden">
-              <Image src={lumenImages.thalasiImmersa} alt="Thalasi immersa" fill sizes="45vw" className="object-cover" />
+              <Image src={lumenImages.thalasiPosa} alt="Thalasi tra le mani" fill sizes="45vw" className="object-cover" />
             </div>
           </ClipReveal>
         </div>

@@ -13,6 +13,11 @@ export const lumenImages = {
   thalasiImmersa: "/images/web/Thalasi-Immersa.jpg",
   profumiMurettoPalazzo: "/images/web/Profumi-MurettoPalazzo.jpg",
   profumiConMuretto: "/images/web/Profumi-conMuretto.jpg",
+  /** Servizio fotografico Thalasi (ritagli verticali: il flacone resta sempre in quadro) */
+  thalasiPosa: "/images/web/Thalasi-Posa.jpg",
+  thalasiSguardo: "/images/web/Thalasi-Sguardo.jpg",
+  thalasiOmbra: "/images/web/Thalasi-Ombra.jpg",
+  thalasiSpray: "/images/web/Thalasi-Spray.jpg",
   /** Packshot legacy — dettaglio flacone */
   saracenumPackshot: "/ProfumoUomo-Saracenum.webp",
 } as const;

@@ -25,8 +25,8 @@ export const products: Product[] = [
     name: "Saracenum Uomo",
     tagline: "Nato tra le rocce e il mare, affinato negli abissi calabresi",
     description:
-      "Un profumo maschile, legnoso-marino, affinato nelle profondità del Tirreno. Le note di bergamotto calabrese si fondono con legni arabi caldi e l'acqua di mare che rinfresca e potenzia le essenze botaniche.",
-    price: 89,
+      "Saracenum è un profumo maschile, legnoso-marino, affinato nelle profondità del Tirreno. Le note di bergamotto calabrese si fondono con legni arabi caldi e l'acqua di mare che rinfresca e potenzia le essenze botaniche.",
+    price: 129,
     size: "100ml",
     image: lumenImages.saracenumMuretto,
     images: [
@@ -49,12 +49,16 @@ export const products: Product[] = [
     name: "Thalasi Donna",
     tagline: "L'onda che profuma, il sole che scalda",
     description:
-      "Un profumo femminile, fresco-marino, che evoca le onde e i fiori d'arancio. Le note floreali calabresi si intrecciano con il sale marino e legni morbidi per una fragranza elegante e avvolgente.",
-    price: 89,
+      "Thalasi è un profumo femminile, fresco-marino, che evoca le onde e i fiori d'arancio. Le note floreali calabresi si intrecciano con il sale marino e legni morbidi per una fragranza elegante e avvolgente.",
+    price: 129,
     size: "100ml",
     image: lumenImages.thalasiMuretto,
     images: [
       lumenImages.thalasiMuretto,
+      lumenImages.thalasiPosa,
+      lumenImages.thalasiSguardo,
+      lumenImages.thalasiOmbra,
+      lumenImages.thalasiSpray,
       lumenImages.thalasiImmersa,
       lumenImages.profumiConMuretto,
       lumenImages.profumiMurettoPalazzo,

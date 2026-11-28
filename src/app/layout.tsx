@@ -28,9 +28,6 @@ const pinyon = Pinyon_Script({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://lumenmaris.it"),
-  icons: {
-    icon: "/FaviconLumen.png",
-  },
   title: {
     default: "Lumen Maris | Underwater Parfume",
     template: "%s | Lumen Maris",
