@@ -15,7 +15,7 @@ const steps: JourneyStep[] = [
     title: "Raccolta",
     accent: "Botaniche calabresi",
     description:
-      "Bergamotto e agrumi da Reggio Calabria, erbe aromatiche e legni arabi: materie prime scelte a mano sulla costa.",
+      "Bergamotto di Calabria, acqua di mare, rose, iris, vetiver e legni: le essenze di Thalasi e Saracenum.",
     image: lumenImages.profumiMurettoPalazzo,
     alt: "Territorio calabrese",
   },

@@ -25,7 +25,7 @@ export const products: Product[] = [
     name: "Saracenum Uomo",
     tagline: "Nato tra le rocce e il mare, affinato negli abissi calabresi",
     description:
-      "Saracenum è un profumo maschile, legnoso-marino, affinato nelle profondità del Tirreno. Le note di bergamotto calabrese si fondono con legni arabi caldi e l'acqua di mare che rinfresca e potenzia le essenze botaniche.",
+      "Saracenum è un profumo maschile, legnoso-marino, affinato nelle profondità del Tirreno. Bergamotto, limone e acqua di mare si aprono su vetiver, gelsomino e legni, e si chiudono su oud, cuoio e tabacco.",
     price: 129,
     size: "100ml",
     image: lumenImages.saracenumMuretto,
@@ -38,9 +38,9 @@ export const products: Product[] = [
     ],
     gender: "uomo",
     family: "legnoso-marino",
-    topNotes: ["Bergamotto", "Agrumi calabresi"],
-    heartNotes: ["Botaniche marine", "Erbe aromatiche"],
-    baseNotes: ["Legni arabi caldi", "Oud", "Ambra"],
+    topNotes: ["Bergamotto", "Limone", "Acqua di mare"],
+    heartNotes: ["Vetiver", "Gelsomino", "Sandalo", "Cedro"],
+    baseNotes: ["Oud", "Cuoio", "Tabacco", "Sandalo"],
     badge: "Primo al Mondo",
   },
   {
@@ -49,7 +49,7 @@ export const products: Product[] = [
     name: "Thalasi Donna",
     tagline: "L'onda che profuma, il sole che scalda",
     description:
-      "Thalasi è un profumo femminile, fresco-marino, che evoca le onde e i fiori d'arancio. Le note floreali calabresi si intrecciano con il sale marino e legni morbidi per una fragranza elegante e avvolgente.",
+      "Thalasi è un profumo femminile, fresco-marino, che evoca l'onda e il sole. Bergamotto, pepe rosa e acqua di mare si aprono su rosa e iris, e si chiudono su ambra, muschio, cuoio e vaniglia.",
     price: 129,
     size: "100ml",
     image: lumenImages.thalasiMuretto,
@@ -65,9 +65,9 @@ export const products: Product[] = [
     ],
     gender: "donna",
     family: "fresco-marino",
-    topNotes: ["Bergamotto", "Agrumi", "Fiori calabresi"],
-    heartNotes: ["Sale marino", "Botaniche"],
-    baseNotes: ["Legni morbidi", "Musk", "Ambra"],
+    topNotes: ["Bergamotto", "Pepe rosa", "Acqua di mare"],
+    heartNotes: ["Rosa", "Iris", "Ambra", "Oud"],
+    baseNotes: ["Ambra", "Muschio", "Cuoio", "Vaniglia"],
     badge: "Primo al Mondo",
   },
 ];

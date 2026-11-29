@@ -17,7 +17,7 @@ interface ProductPageClientProps {
 }
 
 const features = [
-  { icon: Leaf, title: "Botanica locale", desc: "Bergamotto e agrumi calabresi" },
+  { icon: Leaf, title: "Botanica locale", desc: "Bergamotto di Calabria" },
   { icon: Waves, title: "Affinamento sottomarino", desc: "6 mesi a 35 metri di profondità" },
   { icon: Package, title: "Imbottigliamento artigianale", desc: "Ogni flacone è unico" },
 ];
