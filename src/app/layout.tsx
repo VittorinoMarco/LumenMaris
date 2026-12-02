@@ -1,7 +1,8 @@
-import type { Metadata, Viewport } from "next";
+import type { Viewport } from "next";
 import { Bodoni_Moda, Outfit, Pinyon_Script } from "next/font/google";
 import "./globals.css";
 import { ConditionalChrome } from "@/components/layout/ConditionalChrome";
+import { rootMetadata } from "@/lib/seo";
 
 const bodoni = Bodoni_Moda({
   subsets: ["latin"],
@@ -26,28 +27,7 @@ const pinyon = Pinyon_Script({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://lumenmaris.it"),
-  title: {
-    default: "Lumen Maris | Underwater Parfume",
-    template: "%s | Lumen Maris",
-  },
-  description:
-    "Profumi affinati a 35 metri nel mare calabrese. Saracenum e Thalasi — Lumen Maris, underwater parfume.",
-  keywords: [
-    "Lumen Maris",
-    "profumi",
-    "Calabria",
-    "underwater parfume",
-    "affinamento sottomarino",
-    "Saracenum",
-    "Thalasi",
-  ],
-  openGraph: {
-    type: "website",
-    locale: "it_IT",
-  },
-};
+export const metadata = rootMetadata;
 
 export const viewport: Viewport = {
   themeColor: "#f6f0e6",

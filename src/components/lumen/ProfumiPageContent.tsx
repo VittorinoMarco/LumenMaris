@@ -23,8 +23,8 @@ export function ProfumiPageContent() {
         </Reveal>
         <LumenDisplayTitle as="h1" size="lg" lines={[{ serif: "Due profumi", script: "un mare" }]} />
         <SplitLines className="lm-body mx-auto mt-10 max-w-2xl md:text-[17px]">
-          Lumen Maris imbottiglia ogni profumo, poi immerge il flacone intero a 35 metri: sale, pressione e buio del Tirreno
-          calabrese affinano Saracenum e Thalasi. Ogni bottiglia è unica.
+          Lumen Maris è profumeria artistica: profumi all&apos;acqua di mare. Ogni flacone viene immerso intero a 35 metri, e
+          sale, pressione e buio del Tirreno calabrese affinano Saracenum e Thalasi. Underwater parfum.
         </SplitLines>
         <Reveal className="mt-8" delay={0.1}>
           <Link href="/" className="lm-link lm-ui text-[11px] uppercase tracking-[0.24em]">

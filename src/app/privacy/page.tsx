@@ -1,10 +1,13 @@
 import { LumenDisplayTitle } from "@/components/lumen/LumenDisplayTitle";
 import { Reveal } from "@/components/motion/Reveal";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata = {
-  title: "Privacy Policy",
-  description: "Informativa sulla privacy di Lumen Maris.",
-};
+export const metadata = pageMeta({
+  title: "Privacy",
+  description:
+    "Informativa privacy di Lumen Maris, profumeria artistica. Come usiamo i dati di ordini e contatti dei profumi all'acqua di mare.",
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (

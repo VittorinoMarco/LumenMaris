@@ -78,6 +78,7 @@ export function LumenProgettoSection() {
             Il processo
           </Reveal>
           <LumenDisplayTitle
+            as="h2"
             align="left"
             size="lg"
             lines={[{ serif: "Affinamento" }, { serif: "sotto", script: "il mare" }]}

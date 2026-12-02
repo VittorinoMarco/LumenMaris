@@ -3,7 +3,8 @@ import { Button } from "@/components/ui/button";
 
 export const metadata = {
   title: "Pagamento annullato",
-  description: "Il checkout è stato annullato.",
+  description: "Il checkout Lumen Maris è stato annullato.",
+  robots: { index: false, follow: false },
 };
 
 export default function CheckoutCancelPage() {

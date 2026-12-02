@@ -79,10 +79,10 @@ export function LumenTerritorioSection() {
           <Reveal as="p" className="lm-eyebrow mb-6">
             Origini
           </Reveal>
-          <LumenDisplayTitle align="left" size="lg" lines={[{ serif: "Il", script: "territorio" }]} />
+          <LumenDisplayTitle as="h2" align="left" size="lg" lines={[{ serif: "Il", script: "territorio" }]} />
           <SplitLines className="lm-body mt-8 max-w-sm">
-            Dalle coltivazioni di bergamotto alla costa di San Nicola Arcella: la Calabria è l&apos;anima di ogni
-            fragranza Lumen Maris.
+            Dalle coltivazioni di bergamotto alla costa di San Nicola Arcella: la Calabria è l&apos;anima della
+            profumeria artistica Lumen Maris.
           </SplitLines>
           <p className="lm-script t-accent mt-8 hidden text-[2rem] md:block">scorri →</p>
         </div>

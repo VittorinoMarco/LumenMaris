@@ -14,7 +14,15 @@ export function LumenPerfumiSection() {
     <>
       <div data-theme="mist" className="pb-6 pt-4 md:pb-10">
         <Marquee
-          items={["underwater parfume", "35 metri", "sei mesi", "Calabria", "Tirreno", "sale e sole"]}
+          items={[
+            "Lumen Maris",
+            "profumi all'acqua di mare",
+            "profumeria artistica",
+            "underwater parfum",
+            "underwater parfume",
+            "35 metri",
+            "Calabria",
+          ]}
         />
       </div>
 
@@ -22,10 +30,10 @@ export function LumenPerfumiSection() {
         <Reveal as="p" className="lm-eyebrow mb-6">
           La collezione
         </Reveal>
-        <LumenDisplayTitle size="lg" lines={[{ serif: "Due profumi", script: "un mare" }]} />
+        <LumenDisplayTitle as="h2" size="lg" lines={[{ serif: "Due profumi", script: "un mare" }]} />
         <SplitLines className="lm-body mx-auto mt-8 max-w-lg">
-          Saracenum e Thalasi, affinati a 35 metri nel Tirreno. Nessuna griglia, nessuna fretta: solo racconto olfattivo e
-          pre-order.
+          Saracenum e Thalasi, profumi all&apos;acqua di mare di Lumen Maris, affinati a 35 metri nel Tirreno. Profumeria
+          artistica, underwater parfum, in pre-order.
         </SplitLines>
       </section>
 

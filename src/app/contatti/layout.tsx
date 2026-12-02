@@ -1,15 +1,27 @@
-import type { Metadata } from "next";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd, pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Contatti",
   description:
-    "Contattaci per informazioni sui profumi Spirito Alchemico. San Nicola Arcella, Calabria, Italia.",
-};
+    "Scrivi a Lumen Maris, profumeria artistica a San Nicola Arcella, in Calabria. Pre-order dei profumi all'acqua di mare Saracenum e Thalasi.",
+  path: "/contatti",
+});
 
 export default function ContattiLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return children;
+  return (
+    <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Contatti", path: "/contatti" },
+        ])}
+      />
+      {children}
+    </>
+  );
 }

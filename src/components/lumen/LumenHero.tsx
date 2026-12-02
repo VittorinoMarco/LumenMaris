@@ -113,7 +113,7 @@ export function LumenHero() {
         {/* titolo */}
         <div className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center px-[var(--lm-section-px)] text-center">
           <p data-hero-in className="lm-ui mb-6 text-[10px] uppercase tracking-[0.42em] text-white/75 md:mb-8">
-            Underwater parfume · Calabria
+            Underwater parfum · Calabria
           </p>
           <div data-hero-title className="will-change-transform">
             <LumenDisplayTitle
@@ -125,7 +125,7 @@ export function LumenHero() {
             />
           </div>
           <p data-hero-in className="lm-ui mx-auto mt-8 max-w-md text-[13.5px] font-light leading-relaxed text-white/85 md:mt-10 md:text-sm">
-            Il primo affinamento di profumi a 35 metri di profondità. Nato dal mare calabrese.
+            Profumeria artistica. Il primo affinamento di profumi all&apos;acqua di mare, a 35 metri nel Tirreno calabrese.
           </p>
           <div data-hero-in className="pointer-events-auto mt-10 flex flex-wrap justify-center gap-3 md:mt-12 md:gap-4">
             <Link href="/profumi" className="lm-btn lm-btn-ghost-light">

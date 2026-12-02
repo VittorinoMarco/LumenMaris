@@ -56,7 +56,7 @@ export function ProductPageClient({ product, relatedProduct }: ProductPageClient
                 <Image
                   key={src}
                   src={src}
-                  alt={product.name}
+                  alt={`${product.name}, profumo all'acqua di mare Lumen Maris`}
                   fill
                   priority={i === 0}
                   sizes="(max-width: 1024px) 90vw, 480px"
@@ -83,7 +83,7 @@ export function ProductPageClient({ product, relatedProduct }: ProductPageClient
                     i === active ? "opacity-100 ring-1 ring-[var(--t-fg)] ring-offset-4 ring-offset-transparent" : "opacity-50 hover:opacity-90"
                   )}
                 >
-                  <Image src={src} alt="" fill sizes="48px" className="object-cover" />
+                  <Image src={src} alt={`${product.name}, foto ${i + 1}`} fill sizes="48px" className="object-cover" />
                 </button>
               ))}
             </div>

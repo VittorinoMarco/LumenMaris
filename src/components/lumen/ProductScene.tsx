@@ -119,7 +119,7 @@ export function ProductScene({ product, index, theme }: ProductSceneProps) {
               <Link href={`/profumi/${product.slug}`} className="group block" aria-label={`Scopri ${product.name}`}>
                 <ParallaxImage
                   src={product.image}
-                  alt={product.name}
+                  alt={`${product.name}, profumo all'acqua di mare Lumen Maris`}
                   sizes="(max-width: 1024px) 90vw, 520px"
                   speed={7}
                   frameClassName="lm-arch aspect-[3/4.35] shadow-[0_40px_80px_-38px_rgba(30,40,45,0.55)]"

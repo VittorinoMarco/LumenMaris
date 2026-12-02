@@ -20,21 +20,21 @@ export function LumenPoetrySection() {
         <Float distance={70} className="absolute left-0 top-[2%] hidden w-[21%] lg:block">
           <ClipReveal>
             <ParallaxFrame speed={7} className="lm-arch aspect-[3/4.2] shadow-[0_30px_60px_-30px_rgba(14,54,71,0.45)]">
-              <Image src={lumenImages.saracenumScoglioAcqua} alt="Scogliera e mare" fill sizes="22vw" className="object-cover" />
+              <Image src={lumenImages.saracenumScoglioAcqua} alt="Scogliera del Tirreno, mare di Lumen Maris" fill sizes="22vw" className="object-cover" />
             </ParallaxFrame>
           </ClipReveal>
         </Float>
         <Float distance={110} className="absolute right-[1%] top-[26%] hidden w-[19%] lg:block">
           <ClipReveal from="left" delay={0.1}>
             <ParallaxFrame speed={7} className="aspect-[4/5] rounded-[2rem] shadow-[0_30px_60px_-30px_rgba(14,54,71,0.45)]">
-              <Image src={lumenImages.thalasiPosa} alt="Thalasi tra le mani" fill sizes="20vw" className="object-cover" />
+              <Image src={lumenImages.thalasiPosa} alt="Thalasi, profumo all'acqua di mare Lumen Maris" fill sizes="20vw" className="object-cover" />
             </ParallaxFrame>
           </ClipReveal>
         </Float>
         <Float distance={50} className="absolute bottom-[0%] left-[13%] hidden w-[13%] lg:block">
           <ClipReveal from="top" delay={0.2}>
             <ParallaxFrame speed={6} className="aspect-square rounded-full shadow-[0_24px_50px_-26px_rgba(14,54,71,0.5)]">
-              <Image src={lumenImages.profumiMurettoPalazzo} alt="Profumi sul muretto" fill sizes="14vw" className="object-cover" />
+              <Image src={lumenImages.profumiMurettoPalazzo} alt="Saracenum e Thalasi, profumi all'acqua di mare sul muretto" fill sizes="14vw" className="object-cover" />
             </ParallaxFrame>
           </ClipReveal>
         </Float>
@@ -53,12 +53,12 @@ export function LumenPoetrySection() {
         <div className="mt-14 grid grid-cols-2 gap-4 lg:hidden">
           <ClipReveal>
             <div className="lm-arch relative aspect-[3/4.2]">
-              <Image src={lumenImages.saracenumScoglioAcqua} alt="Scogliera e mare" fill sizes="45vw" className="object-cover" />
+              <Image src={lumenImages.saracenumScoglioAcqua} alt="Scogliera del Tirreno, mare di Lumen Maris" fill sizes="45vw" className="object-cover" />
             </div>
           </ClipReveal>
           <ClipReveal from="top" delay={0.12}>
             <div className="relative mt-10 aspect-[3/4.2] rounded-[1.6rem] overflow-hidden">
-              <Image src={lumenImages.thalasiPosa} alt="Thalasi tra le mani" fill sizes="45vw" className="object-cover" />
+              <Image src={lumenImages.thalasiPosa} alt="Thalasi, profumo all'acqua di mare Lumen Maris" fill sizes="45vw" className="object-cover" />
             </div>
           </ClipReveal>
         </div>

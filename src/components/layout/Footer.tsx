@@ -35,7 +35,8 @@ export function Footer() {
             <p className="lm-italic text-[2rem] leading-tight">Lumen Maris</p>
             <p className="lm-script t-accent mt-1 text-[2rem]">underwater parfume</p>
             <p className="lm-body mt-6 max-w-sm">
-              San Nicola Arcella, Calabria. Scrivici per pre-order, collaborazioni o visite.
+              Profumeria artistica a San Nicola Arcella, in Calabria. Profumi all&apos;acqua di mare, underwater parfume.
+              Scrivici per il pre-order.
             </p>
           </Reveal>
 

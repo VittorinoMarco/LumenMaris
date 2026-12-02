@@ -50,6 +50,9 @@ export default function ContattiPage() {
             Parliamo
           </Reveal>
           <LumenDisplayTitle as="h1" size="lg" lines={[{ serif: "Scrivici", script: "ti rispondiamo" }]} />
+          <Reveal as="p" className="lm-body mx-auto mt-8 max-w-xl">
+            Lumen Maris, profumeria artistica a San Nicola Arcella. Scrivi per il pre-order dei profumi all&apos;acqua di mare.
+          </Reveal>
         </div>
 
         <div className="mt-20 grid gap-16 lg:grid-cols-[1.2fr_1fr] lg:gap-24">
